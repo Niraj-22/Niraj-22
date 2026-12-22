@@ -17,7 +17,6 @@
 - 🤝 Looking for guidance on **React Router v7 best practices**
 - 👨‍💻 Check out my portfolio: [niraj-chordia.vercel.app](https://niraj-chordia.vercel.app/)
 - 💬 Ask me about **React, Node, and modern software development**
-- 📄 View my resume: [Google Drive](https://drive.google.com/file/d/1rXGcX8W9gTEZ8bqcjYChF-B5XbRP2gq2/view?usp=sharing)
 - 📫 Reach me at: **9422571198**
 
 ---
